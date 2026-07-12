@@ -4,7 +4,7 @@ Welcome to **NebulaChat**, a real-time, dark-mode, glassmorphic chat application
 
 ---
 
-## 📂 Project Structure
+##  Project Structure
 
 ```text
 realtime-chat-app/
@@ -35,7 +35,7 @@ realtime-chat-app/
 
 ---
 
-## 🛠️ Technical Stack & Dependencies
+##  Technical Stack & Dependencies
 
 ### Frontend (Client)
 - **Vite + React**: Quick boot times, modern development workflow, and fast module replacement.
@@ -52,7 +52,7 @@ realtime-chat-app/
 
 ---
 
-## ⚙️ Project Setup & Installation
+##  Project Setup & Installation
 
 ### Prerequisites
 Make sure you have [Node.js](https://nodejs.org/) installed (v18+ recommended).
@@ -106,7 +106,7 @@ Open your browser and navigate to `http://localhost:5173`. You can open multiple
 
 ---
 
-## 🌐 Environment Variables
+##  Environment Variables
 
 ### Backend (`backend/.env`)
 Create a `.env` file in the root of the `backend/` folder (we have created a default one for you):
@@ -120,7 +120,7 @@ NODE_ENV=development
 
 ---
 
-## 🎨 Design Decisions
+##  Design Decisions
 
 ### 1. Persistent Storage: JSON-file database vs. SQLite / MongoDB
 As an intern, I wanted to ensure this application runs perfectly on **any developer's computer (especially Windows)** without complex installation steps.
@@ -139,7 +139,7 @@ To prevent the client from spamming WebSocket events during heavy typing:
 
 ---
 
-## 🧠 Assumptions Made
+##  Assumptions Made
 
 1. **Dummy Authentication Model**: There is no password verification or database hashing. Users register their name and select an avatar. If the username is already active on another open socket, they share the chat state (like logging in on multiple devices).
 2. **Global Chat Room**: All connected sockets share a single default chat lobby ("Main Atmosphere"). This allows instant multi-client verification without implementing complex multi-room systems in version 1.0.
